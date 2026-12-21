@@ -1,10 +1,11 @@
-# 📊 Análise do Impacto das Redes Sociais na Produtividade
+# Análise de Redes Sociais e Produtividade
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0.2-lightgrey.svg)](https://pandas.pydata.org/)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.2.2-orange.svg)](https://scikit-learn.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7.1-green.svg)](https://matplotlib.org/)
 [![Seaborn](https://img.shields.io/badge/Seaborn-0.12.2-red.svg)](https://seaborn.pydata.org/)
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
 
 ![Banner do Projeto](notebooks/eda_plots_visuals/correlation_heatmap.png)
 
@@ -189,8 +190,8 @@ Média                   0.79       0.78      0.78        9876
 
 1. **Clone o Repositório**
 ```bash
-git clone [url-do-repositorio]
-cd Social-Media-vs-Productivity-Analysis
+git clone https://github.com/deoliveiraphe/analise-redes-sociais-produtividade.git
+cd analise-redes-sociais-produtividade
 ```
 
 2. **Crie e Ative o Ambiente Virtual**
@@ -358,43 +359,17 @@ def get_student_recommendations():
 - Entre outras
 
 ---
-Desenvolvido por Pedro Oliveira | 2025
 
-Este projeto faz parte do meu portfólio de Data Science, demonstrando habilidades em:
-- Análise Exploratória de Dados
-- Pré-processamento e Feature Engineering
-- Modelagem com algoritmos de Machine Learning
-- Tratamento de Dados Desbalanceados (SMOTE)
-- Visualização de Dados
-- Interpretação e Comunicação de Resultados
+## Fluxo de Branches
 
-Para mais projetos, visite meu [GitHub](https://github.com/pholiveira3).
+Este repositório adota o fluxo padrão com branches protegidas:
 
-## 📫 Contato e Contribuições
+- **`main`** — versão estável / produção (protegida contra push direto e force-push)
+- **`dev`** — branch de integração e desenvolvimento contínuo (protegida)
+- **`feat/*`**, **`fix/*`**, **`docs/*`**, **`chore/*`** — branches de trabalho criadas a partir de `dev` e integradas via Pull Request
 
-### Entre em Contato
-- LinkedIn: [Pedro Oliveira](https://linkedin.com/in/seu-linkedin)
-- Email: pholiveira3@gmail.com
-- Portfolio: [pholiveira3.github.io](https://pholiveira3.github.io)
+---
 
-### Como Contribuir
-1. Faça um Fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/NovaFeature`)
-3. Commit suas mudanças (`git commit -m 'Adicionando nova feature'`)
-4. Push para a branch (`git push origin feature/NovaFeature`)
-5. Abra um Pull Request
+## Licença
 
-### Citação
-Se este projeto foi útil para sua pesquisa ou trabalho, por favor cite como:
-```bibtex
-@misc{oliveira2025social,
-  author = {Oliveira, Pedro},
-  title = {Análise do Impacto das Redes Sociais na Produtividade},
-  year = {2025},
-  publisher = {GitHub},
-  url = {https://github.com/pholiveira3/Social-Media-vs-Productivity-Analysis}
-}
-```
-
-### Licença
-Este projeto está sob a licença MIT - veja o arquivo [LICENSE.md](LICENSE.md) para detalhes.
+Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
